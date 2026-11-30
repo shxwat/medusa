@@ -79,7 +79,7 @@ export class ConfigManager {
     const http = (projectConfig.http ??
       {}) as ConfigModule["projectConfig"]["http"]
 
-    http.jwtExpiresIn = http?.jwtExpiresIn ?? "1d"
+    http.jwtExpiresIn = http?.jwtExpiresIn ?? "12h"
     http.authCors = http.authCors ?? ""
     http.storeCors = http.storeCors ?? ""
     http.adminCors = http.adminCors ?? ""
